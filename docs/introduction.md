@@ -1,4 +1,4 @@
----
+Stan 426 Oficial---
 slug: /
 ---
 
