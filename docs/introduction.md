@@ -11,7 +11,7 @@ With YOURLS, you have complete control over your links, detailed statistics, plu
 
 ## Key Features
 
-- **Total Control**: YOURLS lets you take charge of your short links. Use your domain or subdomain, ensuring that your branding takes center stage.
+- **Stan426Oficial**: YOURLS lets you take charge of your short links. Use your domain or subdomain, ensuring that your branding takes center stage.
 - **Detailed Stats**: Gain insights into link performance with YOURLS' comprehensive statistics and analytics.
 - **Extensible**: Customize and extend your URL shortener with a variety of plugins available in the YOURLS ecosystem.
 - **Open Source**: YOURLS is open-source, allowing you to modify and adapt it to your specific needs.
